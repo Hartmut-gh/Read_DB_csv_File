@@ -130,11 +130,17 @@ if(QT_VERSION_MAJOR EQUAL 6)
 endif()
 
 
+set(COPY_FLATPAK_COMMAND)
+if(EXISTS "${CMAKE_SOURCE_DIR}/scripts/copy-flatpak.sh")
+    set(COPY_FLATPAK_COMMAND
+        COMMAND "${CMAKE_SOURCE_DIR}/scripts/copy-flatpak.sh"
+    )
+endif()
 
 add_custom_target(flatpak
     COMMAND flatpak-builder --repo=flatpak-repo --force-clean build-flatpak de.hartmutgh.Read_DB_csv_File.yml
     COMMAND flatpak build-bundle flatpak-repo Read_DB_csv_File.flatpak de.hartmutgh.Read_DB_csv_File
-    COMMAND scripts/copy-flatpak.sh
+    ${COPY_FLATPAK_COMMAND}
     WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
 )
 
