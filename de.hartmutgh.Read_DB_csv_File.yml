@@ -1,0 +1,40 @@
+app-id: de.hartmutgh.Read_DB_csv_File
+
+runtime: org.kde.Platform
+runtime-version: "6.11"
+sdk: org.kde.Sdk
+
+command: Read_DB_csv_File
+
+finish-args:
+  - --share=network
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+  - --share=ipc
+  - --filesystem=home
+  - --filesystem=/media
+  - --filesystem=/mnt
+  - --filesystem=/run/media
+  - --env=LANG=de_DE.UTF-8
+  - --env=LC_ALL=de_DE.UTF-8
+
+modules:
+  - name: exiv2
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_INSTALL_LIBDIR=lib
+      - -DEXIV2_ENABLE_BUILD_SAMPLES=OFF
+      - -DEXIV2_ENABLE_BUILD_PO=OFF
+      - -DEXIV2_ENABLE_XMP=ON
+      - -DCMAKE_BUILD_TYPE=Release
+
+  - name: Read_DB_csv_File
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+#       - -DFLATPAK_BUILD=ON
+
+    sources:
+      - type: dir
+        path: .

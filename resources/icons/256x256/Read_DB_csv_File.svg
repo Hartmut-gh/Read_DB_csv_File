@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b6cb0"/>
+      <stop offset="100%" stop-color="#1a365d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hintergrund -->
+  <rect x="16" y="16" width="224" height="224" rx="48"
+        fill="url(#bg)"/>
+
+  <!-- Dokument -->
+  <path d="M60 40
+           H145
+           L190 85
+           V210
+           H60
+           Z"
+        fill="white"/>
+
+  <!-- Dokument-Ecke -->
+  <path d="M145 40 V85 H190"
+        fill="#dbeafe"/>
+
+  <!-- Tabelle -->
+  <rect x="82" y="100" width="78" height="70"
+        fill="none"
+        stroke="#2b6cb0"
+        stroke-width="5"/>
+
+  <line x1="82" y1="123" x2="160" y2="123"
+        stroke="#2b6cb0" stroke-width="4"/>
+  <line x1="82" y1="146" x2="160" y2="146"
+        stroke="#2b6cb0" stroke-width="4"/>
+  <line x1="121" y1="100" x2="121" y2="170"
+        stroke="#2b6cb0" stroke-width="4"/>
+
+  <!-- großer Euro-Hintergrund -->
+  <circle cx="184" cy="184" r="56"
+          fill="#38a169"
+          stroke="white"
+          stroke-width="4"/>
+
+  <!-- großes Euro-Zeichen -->
+  <text x="185" y="214"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="82"
+        font-weight="bold"
+        fill="white">€</text>
+
+</svg>

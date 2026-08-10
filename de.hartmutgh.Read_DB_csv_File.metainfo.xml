@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+
+  <id>de.hartmutgh.Read_DB_csv_File</id>
+
+  <name>Read DB csv File</name>
+  <!-- <name xml:lang="en">Read DB csv File</name> -->
+  <name xml:lang="de">Lese DB csv Datei</name>
+
+  <summary>Categorize and analyze bank statement CSV files of 'Deutsche Bank'</summary>
+  <!-- <summary xml:lang="en">Read the csv file of the bank statement of the 'Deutsche Bank' and shows the value categorized and per month.</summary> -->
+  <summary xml:lang="de">Lese die Kontoauszugs-csv Datei der 'Deutsche Bank' und stelle die Werte kategorisiert und pro Monat dar.</summary>
+
+  <icon type="stock">de.hartmutgh.Read_DB_csv_File</icon>
+  <launchable type="desktop-id">de.hartmutgh.Read_DB_csv_File.desktop</launchable>
+
+  <description>
+    <p xml:lang="en">
+      After selecting a csv file, which contains the bank statement of a certain period and was provided by the web portal of the 'Deutsche Bank'
+      the app analysis all data to categorize each item.
+    </p>
+    <p xml:lang="de">
+      Four different fields are used for this categorization:
+    </p>
+    <ul>
+      <li>Umsatzart</li>
+      <li>Begünstigter / Auftraggeber</li>
+      <li>Verwendungszweck</li>
+      <li>IBAN</li>
+    </ul>
+    <p xml:lang="en">
+      You can define, which keyword text is used for searching in these fields to categorize the item.
+    </p>
+    <p xml:lang="de">
+      You can have multiple keyword texts. When you define them, each line in the edit box will be one text. So, if you need multiple
+      keyword texts, just simply use multiple lines.
+    </p>
+    <p xml:lang="de">
+      In the final table you can select a month.
+    </p>
+    <p xml:lang="de">
+      There are three columns:
+    </p>
+    <ul>
+      <li>Category name</li>
+      <li>List of all single values</li>
+      <li>Sum for this category</li>
+    </ul>
+     <p xml:lang="en">
+      At the top you see the starting sum, at the bottom the final sum of the selected month.
+    </p>
+    <p xml:lang="de">
+      When you click on the field with the single value, a popup window opens where you can see the details.
+      Additionally a formula becomes available in the clipboard, which contains all single values:
+    </p>
+    <p xml:lang="de">
+      Example: '= -34.56 - 12.45 + 56.26'
+    </p>
+    <p xml:lang="de">
+      You can paste this directly into a cell of a calc sheet.
+    </p>
+    <p xml:lang="de">
+      At the bottom left you will find a button to set up the categories and keywords.
+    </p>
+
+    <p xml:lang="de">
+      Nachdem eine csv Datei ausgewählt wurde, welche den Kontoauszug eines betsimmten Datums-Intervalls enthält und vom Web-Portal der 'Deutsche Bank'
+      zur Verfügung gestellt wurde, analysiert die App alle Daten und kategorisiert jeden Eintrag.
+    </p>
+    <p xml:lang="de">
+      Vier verschiedene Felder werden für die Kategorisierung verwendet:
+    </p>
+    <ul>
+      <li>Umsatzart</li>
+      <li>Begünstigter / Auftraggeber</li>
+      <li>Verwendungszweck</li>
+      <li>IBAN</li>
+    </ul>
+    <p xml:lang="de">
+      Du kannst definieren, welcher Schlüsseltext zum Suchen in diesen Feldern verwendet wird, um einen Eintrag zu kategorisieren.
+    </p>
+    <p xml:lang="de">
+      Du kannst pro Kategorie mehrere Schlüsseltexts haben. Wenn du sie definierst, steht jede Zeile als ein Schlüsseltext. D.h., wenn du mehrere brauchst,
+      beutze einfach mehrere Zeilen.
+    </p>
+    <p xml:lang="de">
+      In der abschließenden Tabelle kannst du einen Monat auswählen.
+    </p>
+    <p xml:lang="de">
+      Die Tabelle hat drei Spalten:
+    </p>
+    <ul>
+      <li>Kategorie</li>
+      <li>Liste alle Einzelwerte</li>
+      <li>Summe der Einzelwerte</li>
+    </ul>
+    <p xml:lang="de">
+      Oben findest du den Anfangs-Saldo, unten den End-Saldo für den ausgewählten Monat.
+    </p>
+    <p xml:lang="de">
+      Wenn du auf das Feld mit den Einzelwerte klickst, öffnet sich ein Fenster, wo die Detail siehst.
+      Gleichzeitig wird die Summen-Formel in die Zwischenablage kopiert. Sie sieht so aus:
+    </p>
+    <p xml:lang="de">
+      Beispiel: '= -34,56 - 12,45 + 56,26'
+    </p>
+    <p xml:lang="de">
+      Du kannst die Formel direkt in die Zelle einer Tabelle pasten.
+    </p>
+    <p xml:lang="de">
+      Unten links ist ein Button zum Definieren der Kategorien und Schlüsseltexte.
+    </p>
+  </description>
+
+  <categories>
+    <category>Finance</category>
+  </categories>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0</project_license>
+
+  <developer id="de.github.hartmutgh">
+    <name>Hartmut-GH</name>
+  </developer>
+
+  <url type="homepage">https://...</url>
+
+  <releases>
+    <release version="1.0.0" date="2026-08-01">
+      <description>
+      <p>First official version.</p>
+      <p xml:lang="de">Erste offizielle Version.</p>
+    </description>
+    </release>
+  </releases>
+
+<!--
+  <screenshots>
+    <screenshot type="default">
+      <image>https://example.org/screenshots/main.png</image>
+      <caption>Das Hauptfenster der Anwendung</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://example.org/screenshots/settings.png</image>
+      <caption>Die Einstellungen der Anwendung</caption>
+    </screenshot>
+  </screenshots>
+-->
+
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">none</content_attribute>
+    <content_attribute id="violence-fantasy">none</content_attribute>
+    <content_attribute id="violence-realistic">none</content_attribute>
+    <content_attribute id="violence-bloodshed">none</content_attribute>
+    <content_attribute id="violence-sexual">none</content_attribute>
+    <content_attribute id="drugs-alcohol">none</content_attribute>
+    <content_attribute id="drugs-narcotics">none</content_attribute>
+    <content_attribute id="sex-nudity">none</content_attribute>
+    <content_attribute id="sex-themes">none</content_attribute>
+    <content_attribute id="language-profanity">none</content_attribute>
+    <content_attribute id="language-humor">none</content_attribute>
+    <content_attribute id="language-discrimination">none</content_attribute>
+    <content_attribute id="social-chat">none</content_attribute>
+    <content_attribute id="social-info">none</content_attribute>
+    <content_attribute id="social-audio">none</content_attribute>
+    <content_attribute id="social-location">none</content_attribute>
+    <content_attribute id="social-contacts">none</content_attribute>
+    <content_attribute id="money-gambling">none</content_attribute>
+    <content_attribute id="money-purchasing">none</content_attribute>
+  </content_rating>
+
+</component>

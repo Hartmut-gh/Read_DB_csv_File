@@ -1,0 +1,24 @@
+# Qt Creator
+.qtcreator/
+CMakeLists.txt.user
+
+# Build-Verzeichnisse
+build/
+build-flatpak/
+
+# Flatpak
+.flatpak-builder/
+flatpak-repo/
+scripts
+
+# Lokale Build-Artefakte
+*.flatpak
+
+# Lokale Archiv-/Sicherungskopien
+archiv_*/
+
+# Nicht benutze UI
+chartdialog.ui
+
+# Nicht für Flatpak nötig
+Read_DB_csv_File.desktop

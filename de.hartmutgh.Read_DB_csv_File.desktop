@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Comment=Read the csv file of the bank statement of the 'Deutsche Bank' and shows the value categorized and per month
+Comment[de]=Liest die csv Datei des Kontoauszugs der 'Deutschen Bank' und zeigt die Werte für jeden Monat kategorisiert an
+Name=Read DB csv File
+Name[de]=Lese DB csv Datei
+Exec=Read_DB_csv_File
+Icon=de.hartmutgh.Read_DB_csv_File
+Categories=Finance;Office;
+StartupWMClass=Read_DB_csv_File
+Keywords=bank;finance;money;account;statement;transactions;budget;expenses;income;analysis;
+Keywords[de]=Konto;Kontoauszug;Bank;Finanzen;Umsätze;Buchungen;Budget;Ausgaben;Einnahmen;Analyse;
+Terminal=false
