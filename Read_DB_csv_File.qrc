@@ -4,7 +4,6 @@
         <file>resources/icons/128x128/Read_DB_csv_File.png</file>
         <file>resources/icons/256x256/Read_DB_csv_File.png</file>
         <file>resources/icons/512x512/Read_DB_csv_File.png</file>
-
         <file>resources/icons/Read_DB_csv_File.svg</file>
     </qresource>
 </RCC>

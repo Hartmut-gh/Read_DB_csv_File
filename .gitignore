@@ -17,8 +17,13 @@ scripts
 # Lokale Archiv-/Sicherungskopien
 archiv_*/
 
-# Nicht benutze UI
-chartdialog.ui
-
 # Nicht für Flatpak nötig
 Read_DB_csv_File.desktop
+
+# chartdialog is not needed anymore
+chartdialog.cpp
+chartdialog.h
+chartdialog.ui
+
+# not used
+main.qml

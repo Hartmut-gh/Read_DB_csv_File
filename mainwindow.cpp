@@ -3,6 +3,7 @@
 #include "managecategories.h"
 #include "detailsdialog.h"
 #include "chartdialog.h"
+#include "chartdialogqtgraphs.h"
 
 #include <algorithm>
 #include <QLocale>
@@ -717,7 +718,7 @@ void MainWindow::on_table_Data_clicked(const QModelIndex &index)
 
     case 2:  // "Monatssumme"
     {
-        QVector<ChartDialog::DataValue> data;
+        QVector<ChartDialogQtGraphs::DataValue> data;
         int checkRow = (row == categories.size())? 0 : row;
         QDate monthBegin(activeMonth.year(), activeMonth.month(), 1);
 
@@ -727,7 +728,7 @@ void MainWindow::on_table_Data_clicked(const QModelIndex &index)
             {
                 if (booking.category == checkRow)
                 {
-                    ChartDialog::DataValue singleData;
+                    ChartDialogQtGraphs::DataValue singleData;
                     singleData.dataDate = booking.bookingDate;
                     singleData.value    = booking.amount;
                     data.append(singleData);
@@ -737,7 +738,7 @@ void MainWindow::on_table_Data_clicked(const QModelIndex &index)
 
         if (data.size() > 0)
         {
-            ChartDialog dlg(data, categories[row-1].text,this);
+            ChartDialogQtGraphs dlg(data, categories[row-1].text,this);
             dlg.exec();
         }
         break;
@@ -745,7 +746,7 @@ void MainWindow::on_table_Data_clicked(const QModelIndex &index)
 
     case 3:  // "Gesamtsumme"
     {
-        QVector<ChartDialog::DataValue> data;
+        QVector<ChartDialogQtGraphs::DataValue> data;
         int checkRow = (row == categories.size())? 0 : row;
 
         for (Booking &booking : allBookings)
@@ -754,7 +755,7 @@ void MainWindow::on_table_Data_clicked(const QModelIndex &index)
             {
                 if (booking.category == checkRow)
                 {
-                    ChartDialog::DataValue singleData;
+                    ChartDialogQtGraphs::DataValue singleData;
                     singleData.dataDate = booking.bookingDate;
                     singleData.value    = booking.amount;
                     data.append(singleData);
@@ -764,7 +765,7 @@ void MainWindow::on_table_Data_clicked(const QModelIndex &index)
 
         if (data.size() > 0)
         {
-            ChartDialog dlg(data, categories[row-1].text,this);
+            ChartDialogQtGraphs dlg(data, categories[row-1].text,this);
             dlg.exec();
         }
         break;

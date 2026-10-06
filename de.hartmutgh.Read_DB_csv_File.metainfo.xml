@@ -123,7 +123,7 @@
     <name>Hartmut-GH</name>
   </developer>
 
-  <url type="homepage">https://...</url>
+  <url type="homepage">https://github.com/Hartmut-gh/Read_DB_csv_File/</url>
 
   <releases>
     <release version="1.0.0" date="2026-08-01">
@@ -134,19 +134,52 @@
     </release>
   </releases>
 
-<!--
   <screenshots>
     <screenshot type="default">
-      <image>https://example.org/screenshots/main.png</image>
-      <caption>Das Hauptfenster der Anwendung</caption>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/01_MainWindow.png</image>
+      <caption>Hauptfenster der Anwendung</caption>
     </screenshot>
 
     <screenshot>
-      <image>https://example.org/screenshots/settings.png</image>
-      <caption>Die Einstellungen der Anwendung</caption>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/02_Manage_Kategorien_01_Main.png</image>
+      <caption>Kategorien verwalten</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/02_Manage_Kategorien_02_Farben.png</image>
+      <caption>Kategorie-Farben ändern</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/02_Manage_Kategorien_03_Keywords.png</image>
+      <caption>Kategorie-Schlüsselwörter ändern</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/03_Details_1.png</image>
+      <caption>Detail-Fenster - Beispiel 1</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/03_Details_2.png</image>
+      <caption>Detail-Fenster - Beispiel 2</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/04_Chart_Einzelwerte.png</image>
+      <caption>Charts - Einzelwerte</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/04_Chart_Monatssummen_1.png</image>
+      <caption>Charts - Monatssummen - Beispiel 1</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Hartmut-gh/Read_DB_csv_File/refs/heads/main/screenshots/04_Chart_Monatssummen_2.png</image>
+      <caption>Charts - Monatssummen - Beispiel 2</caption>
     </screenshot>
   </screenshots>
--->
 
   <content_rating type="oars-1.1">
     <content_attribute id="violence-cartoon">none</content_attribute>

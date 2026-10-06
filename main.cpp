@@ -4,6 +4,12 @@
 #include <QStyle>
 #include <QProxyStyle>
 
+
+
+#include <QQmlApplicationEngine>
+
+
+
 int tooltipDelay = 750;
 
 
@@ -33,6 +39,28 @@ public:
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
+
+/*
+    QQmlApplicationEngine engine;
+    const QUrl url(QStringLiteral("qrc:/qt/qml/ChartsDialog/main.qml"));
+    QObject::connect(
+        &engine,
+        &QQmlApplicationEngine::objectCreated,
+        &a,
+        [url](QObject *obj, const QUrl &objUrl) {
+            if (!obj && url == objUrl)
+                QCoreApplication::exit(-1);
+        },
+        Qt::QueuedConnection);
+    engine.load(url);
+
+    return QGuiApplication::exec();
+
+*/
+
+
+
+
 
     QCoreApplication::setApplicationName("Read_DB_csv_File");
     a.setWindowIcon(QIcon(":/resources/icons/Read_DB_csv_File.svg"));
